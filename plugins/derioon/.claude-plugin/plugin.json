@@ -1,0 +1,16 @@
+{
+  "name": "derioon",
+  "displayName": "DERIOON",
+  "version": "0.3.0",
+  "description": "Search the DERIOON library of website templates, UI kits, 3D assets, components and cursors, pick the right DERIOON studio tool, and add components to your project. Signs in to your DERIOON account in the browser the first time; your plan decides what Claude can use.",
+  "author": {
+    "name": "Erida Labs",
+    "url": "https://www.derioon.com"
+  },
+  "homepage": "https://www.derioon.com/mcp",
+  "repository": "https://github.com/eridalabs/derioon",
+  "license": "MIT",
+  "keywords": ["derioon", "website templates", "ui kits", "3d", "components", "mcp"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.derioon.com/legal/privacy"
+}

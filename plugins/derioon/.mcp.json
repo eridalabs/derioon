@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "derioon": {
+      "type": "http",
+      "url": "https://www.derioon.com/api/mcp",
+      "headers": {
+        "X-Derioon-Client": "claude-code-plugin"
+      }
+    }
+  }
+}

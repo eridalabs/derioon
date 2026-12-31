@@ -1,0 +1,11 @@
+{
+  "name": "derioon",
+  "version": "0.3.0",
+  "description": "Search the DERIOON library and add DERIOON components to your project.",
+  "mcpServers": {
+    "derioon": {
+      "httpUrl": "https://www.derioon.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

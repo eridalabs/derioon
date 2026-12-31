@@ -1,0 +1,15 @@
+{
+  "name": "derioon",
+  "description": "DERIOON for Claude Code: website templates, UI kits, 3D assets, components and studio tools.",
+  "owner": {
+    "name": "Erida Labs",
+    "url": "https://www.derioon.com"
+  },
+  "plugins": [
+    {
+      "name": "derioon",
+      "source": "./plugins/derioon",
+      "description": "Search the DERIOON library and add DERIOON components to your project. Signs in to your DERIOON account in the browser."
+    }
+  ]
+}
